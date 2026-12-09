@@ -39,3 +39,11 @@ Collaborative project completed during the Excelerate Data Visualization Interns
 ## Project Credits
 Excelerate Data Visualization Internship 
 This project was developed collaboratively.
+
+## Project Resources
+
+- [Final Project Presentation (PDF)](Week4_Team2_Project_Presentation.pdf)
+- [Final Project Presentation (PowerPoint)](Week4_Team2_Project_Presentation.pptx)
+- [Week 2 - EDA Report](https://drive.google.com/file/d/1LAwEmfvTY5ZxMg88gDCEKd0QI5SIrBcn/view?usp=drive_link)
+- [Week 3 - Dashboard Report](https://drive.google.com/file/d/1rKpzASQF5BTaLYMBpyX1cc0b90b7Vd8I/view?usp=drive_link)
+- [Interactive Power BI Dashboard](https://drive.google.com/file/d/1VIZx5qgwuiHnOXG7VO2UdANbg2v7JBaI/view?usp=drive_link)

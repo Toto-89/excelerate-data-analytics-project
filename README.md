@@ -42,9 +42,9 @@ This project was developed collaboratively.
 
 ## Project Resources
 
-- [Week 1 - Data Cleaning Report](https://drive.google.com/file/d/16-lMXz1q_JyjzGvwtmHdOeL6dnrZkGHb/view?usp=drive_link)
-- [Week 2 - EDA Report](https://drive.google.com/file/d/1LAwEmfvTY5ZxMg88gDCEKd0QI5SIrBcn/view?usp=drive_link)
-- [Week 3 - Dashboard Report](https://drive.google.com/file/d/1rKpzASQF5BTaLYMBpyX1cc0b90b7Vd8I/view?usp=drive_link)
+- [Week 1 - Data Cleaning Report](./Week1_Data_Cleaning_Report.pdf)
+- [Week 2 - EDA Report](./Week_2_EDA_Report.pdf)
+- [Week 3 - Dashboard Report](./Week_3_Team2_Dashboard_Report.docx.pdf)
 - [Interactive Power BI Dashboard](https://drive.google.com/file/d/1VIZx5qgwuiHnOXG7VO2UdANbg2v7JBaI/view?usp=drive_link)
 - [Final Project Presentation (PDF)](Week4_Team2_Project_Presentation.pdf)
 - [Final Project Presentation (PowerPoint)](Week4_Team2_Project_Presentation.pptx)

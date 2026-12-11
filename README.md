@@ -45,6 +45,6 @@ This project was developed collaboratively.
 - [Week 1 - Data Cleaning Report](./Week1_Data_Cleaning_Report.pdf)
 - [Week 2 - EDA Report](./Week_2_EDA_Report.pdf)
 - [Week 3 - Dashboard Report](./Week_3_Team2_Dashboard_Report.docx.pdf)
-- [Interactive Power BI Dashboard](https://drive.google.com/file/d/1VIZx5qgwuiHnOXG7VO2UdANbg2v7JBaI/view?usp=drive_link)
+- [Interactive Power BI Dashboard](./Week3_Team2_Dashboard_Development%20(1).pbix)
 - [Final Project Presentation (PDF)](Week4_Team2_Project_Presentation.pdf)
 - [Final Project Presentation (PowerPoint)](Week4_Team2_Project_Presentation.pptx)
